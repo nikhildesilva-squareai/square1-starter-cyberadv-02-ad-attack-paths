@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+*.csv
+*.xlsx
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Square 1: keep dataset tracked; never commit the zip artifact
+!dataset/
+!dataset/**
+dataset.zip
